@@ -1,4 +1,4 @@
-# ASU edugate
+### ASU edugate
 
 ### what is edugate?
 1.edugate is a website that is used to help you in your collage and to find your lucters and slides and exrscises for your subjects
@@ -14,14 +14,14 @@
 
 ### how to reach to your slides you have for a main subject 
 
-3.here is the subjacts you have for this semester 
+1.here is the subjacts you have for this semester 
 
 ![image](https://github.com/kratoos202/edugate/assets/163130603/1c775555-82a7-4159-8468-af62d2a7bde7)
 
-4.here is the exersices and slides you have for a subject 
+2.here is the exersices and slides you have for a subject 
 
 ![image](https://github.com/kratoos202/edugate/assets/163130603/ed461004-d3d5-4a18-a652-21570cb35222)
 
-5. choose and press on the slides you want 
+3. choose and press on the slides you want 
 
 
